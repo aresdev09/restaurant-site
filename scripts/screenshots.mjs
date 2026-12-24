@@ -125,7 +125,11 @@ async function captureSection(page, selector, file) {
   await page.screenshot({ path: `${OUT}/mobile-hero.png` });
   console.log("✓ mobile-hero.png");
 
+  // Scroll the map into view and let its tiles paint before the full-page capture.
+  await page.locator("#contact iframe").scrollIntoViewIfNeeded();
+  await page.waitForTimeout(4000);
   await page.evaluate(() => window.scrollTo(0, 0));
+  await page.waitForTimeout(300);
   await page.screenshot({ path: `${OUT}/mobile-full.png`, fullPage: true });
   console.log("✓ mobile-full.png");
 

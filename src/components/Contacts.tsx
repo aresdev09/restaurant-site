@@ -85,9 +85,12 @@ export default function Contacts() {
                     <p className="eyebrow text-cream/45">Opening hours</p>
                     <dl className="mt-3 space-y-2 text-[0.95rem]">
                       {site.hours.map((row) => (
-                        <div key={row.days} className="flex items-baseline justify-between gap-4">
+                        <div
+                          key={row.days}
+                          className="flex flex-col gap-0.5 sm:flex-row sm:items-baseline sm:justify-between sm:gap-4"
+                        >
                           <dt className="text-cream/70">{row.days}</dt>
-                          <dd className={row.time === "Closed" ? "text-cream/35" : "text-right text-cream/90"}>
+                          <dd className={row.time === "Closed" ? "text-cream/45" : "text-cream/90 sm:text-right"}>
                             {row.time}
                           </dd>
                         </div>
