@@ -4,7 +4,7 @@ export const site = {
   tagline: "Seasonal European cooking over open flame.",
   description:
     "Maison Solène is an intimate wood-fired restaurant in Marylebone, London — seasonal European plates, a low-intervention cellar and a candlelit room of forty seats.",
-  url: "https://maisonsolene.example",
+  url: "https://restaurant-site-rouge.vercel.app",
   address: {
     line1: "27 Marylebone Lane",
     line2: "London W1U 2NQ",

@@ -8,6 +8,9 @@ and statically prerendered — no backend required.
 > phone number, email, menu and prices are illustrative. The reservation form is a demo — it
 > validates and confirms entirely in the browser and never sends or stores data.
 
+- **Live site:** https://restaurant-site-rouge.vercel.app
+- **Repository:** https://github.com/aresdev09/restaurant-site
+
 ![Maison Solène hero](screenshots/desktop-hero.png)
 
 ## Highlights
