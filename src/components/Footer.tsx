@@ -77,7 +77,10 @@ export default async function Footer() {
               <a href={site.phoneHref} className="block transition-colors hover:text-gold-2">
                 {site.phone}
               </a>
-              <a href={`mailto:${site.email}`} className="block break-all transition-colors hover:text-gold-2">
+              <a
+                href={`mailto:${site.email}`}
+                className="block whitespace-nowrap text-[0.8rem] tracking-tight transition-colors hover:text-gold-2"
+              >
                 {site.email}
               </a>
             </p>
@@ -86,7 +89,7 @@ export default async function Footer() {
           {/* Hours */}
           <div className="lg:col-span-3">
             <p className="eyebrow text-gold/80">Hours</p>
-            <dl className="mt-5 space-y-3 text-[0.9rem]">
+            <dl className="mt-5 space-y-3 text-[0.82rem]">
               {site.hours.map((row) => (
                 <div key={row.days} className="flex items-baseline justify-between gap-4 border-b border-cream/8 pb-2.5 last:border-b-0">
                   <dt className="text-cream/55">{row.days}</dt>

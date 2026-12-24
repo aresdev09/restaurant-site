@@ -10,11 +10,11 @@ export type GalleryItem = {
 
 export const galleryItems: GalleryItem[] = [
   {
-    src: "/images/dish-tartare.jpg",
+    src: "/images/dish-salad.jpg",
     width: 1600,
-    height: 1605,
-    alt: "Beef tartare with smoked egg yolk and herbs on a dark plate, plated with fine precision",
-    caption: "Beef tartare, smoked egg yolk",
+    height: 2400,
+    alt: "A vibrant heritage tomato and stracciatella salad with fresh herbs in a dark bowl",
+    caption: "Heritage tomato & stracciatella",
     span: "col-span-2 row-span-2",
   },
   {
